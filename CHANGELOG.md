@@ -1,3 +1,14 @@
+## [2.8.0](https://github.com/randomdevpete/jarl/compare/v2.7.0...v2.8.0) (2026-12-06)
+
+### ⚠ BREAKING CHANGES
+
+* **react:** Link leaves modified, new-tab and download clicks on an <a href> to the browser, and a default-prevented click no longer navigates
+
+### Bug Fixes
+
+* **react:** Link leaves modified, new-tab and download clicks on an <a href> to the browser, and a default-prevented click no longer navigates ([39ed4d1](https://github.com/randomdevpete/jarl/commit/39ed4d12d2f99fd497e0888bbe6fb59e44f4b718))
+* **react:** Link, useLink and useHref take their value types from the route alone ([4cd88ea](https://github.com/randomdevpete/jarl/commit/4cd88eaed1dfdce6cb32cca07dbf0106708da8be))
+
 ## [2.7.0](https://github.com/randomdevpete/jarl/compare/v2.6.0...v2.7.0) (2026-09-06)
 
 ### ⚠ BREAKING CHANGES
